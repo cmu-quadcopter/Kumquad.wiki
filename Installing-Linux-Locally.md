@@ -19,7 +19,7 @@ Second, go to [CMU Computing Services for VMWare](https://www.cmu.edu/computing/
 
 ### For Windows
 
-After login, add **VMWare Workstation 15** to cart, and "buy" it. After which you should be given a download link and a license key. Install the program as normal and enter the license key. After installation, follow below steps:
+After login, add **VMWare Workstation 15** to cart, and "buy" it. After which you should be given a download link and a license key. Install the program as normal and enter the license key. If you have trouble, look below for pictures. After installation, follow below steps:
 
 1. Open VMware Workstation and click on "New Virtual Machine".
 2. Select "Typical (recommended)" and click "Next".
@@ -34,7 +34,7 @@ After login, add **VMWare Workstation 15** to cart, and "buy" it. After which yo
 
 ## For Mac
 
-After login, add **VMWare Fusion 8 (for Mac OS X)** to cart, and "buy" it. After which you should be given a download link and a license key. Install the program as normal and enter the license key. After installation, follow below steps:
+After login, add **VMWare Fusion 8 (for Mac OS X)** to cart, and "buy" it. After which you should be given a download link and a license key. Install the program as normal and enter the license key. If you have trouble, look below for pictures. After installation, follow below steps:
 
 1. Launch VMWare Fusion
 2. Click on File - New and choose to Install from disc or image.
@@ -47,7 +47,8 @@ After login, add **VMWare Fusion 8 (for Mac OS X)** to cart, and "buy" it. After
 9. Ubuntu will now install itself without further dialog, but it will take some time.
 10. After installation, if you are on a Mac with retina display, go to Virtual Machines -> Settings -> Display, and check "Use full resolution for Retina Display". Now you may adjust window size at will and resolution wil compensate.
 
-
+Key can be found under the view details after the purchase page.
 ![How did you get to the wiki?](https://github.com/cmu-quadcopter/wiki-photos/blob/master/Screen%20Shot%202019-01-26%20at%204.38.37%20PM.png)
+
 ![](https://github.com/cmu-quadcopter/wiki-photos/blob/master/Screen%20Shot%202019-01-26%20at%204.39.25%20PM.png)
 ![](https://github.com/cmu-quadcopter/wiki-photos/blob/master/Screen%20Shot%202019-01-26%20at%204.39.48%20PM.png)
