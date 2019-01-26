@@ -19,7 +19,7 @@ Second, go to [CMU Computing Services for VMWare](https://www.cmu.edu/computing/
 
 ### For Windows
 
-After login, add **VMWare Workstation 12** to cart, and "buy" it. After which you should be given a download link and a license key. Install the program as normal and enter the license key. After installation, follow below steps:
+After login, add **VMWare Workstation 15** to cart, and "buy" it. After which you should be given a download link and a license key. Install the program as normal and enter the license key. After installation, follow below steps:
 
 1. Open VMware Workstation and click on "New Virtual Machine".
 2. Select "Typical (recommended)" and click "Next".
@@ -46,3 +46,6 @@ After login, add **VMWare Fusion 8 (for Mac OS X)** to cart, and "buy" it. After
 8. Choose where you want to store virtual machine files on the hard disk. The default location is usually fine. The directory with the virtual machine files needs to be frequently backed up so make sure you know where it is.
 9. Ubuntu will now install itself without further dialog, but it will take some time.
 10. After installation, if you are on a Mac with retina display, go to Virtual Machines -> Settings -> Display, and check "Use full resolution for Retina Display". Now you may adjust window size at will and resolution wil compensate.
+
+
+![](https://drive.google.com/open?id=1-JYA_tHtPVcuMSTf5Mdi4p8QEq_aF4cs)
