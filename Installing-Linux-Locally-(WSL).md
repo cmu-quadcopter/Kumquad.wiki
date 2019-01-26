@@ -1,0 +1,3 @@
+WSL (Windows Subsystem Linux) is a way of running a Linux-like terminal on a Windows computer without needing a virtual machine or dual booting. It is still somewhat beta software and a few odd tricks are likely to be needed to get everything working (it disallows stack execution by default, which means that some software might not run until you set special flags; and it does strange stuff to allow networking through Windows, so expect anything with networking to be weird). 
+
+-under construction-
