@@ -1,4 +1,5 @@
 ## Installing ROS
+Or follow this: http://wiki.ros.org/kinetic/Installation/Ubuntu
 
 Installing ROS is a relatively streamlined procress involving just a few terminal commands, feel free to copy the commands below one by one into terminal. However, do take a look at the full installation guide listed above to get some context on what's going on.
 
