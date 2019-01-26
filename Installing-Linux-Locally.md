@@ -48,4 +48,6 @@ After login, add **VMWare Fusion 8 (for Mac OS X)** to cart, and "buy" it. After
 10. After installation, if you are on a Mac with retina display, go to Virtual Machines -> Settings -> Display, and check "Use full resolution for Retina Display". Now you may adjust window size at will and resolution wil compensate.
 
 
-![](https://drive.google.com/open?id=1-JYA_tHtPVcuMSTf5Mdi4p8QEq_aF4cs)
+![How did you get to the wiki?](https://github.com/cmu-quadcopter/wiki-photos/blob/master/Screen%20Shot%202019-01-26%20at%204.38.37%20PM.png)
+![](https://github.com/cmu-quadcopter/wiki-photos/blob/master/Screen%20Shot%202019-01-26%20at%204.39.25%20PM.png)
+![](https://github.com/cmu-quadcopter/wiki-photos/blob/master/Screen%20Shot%202019-01-26%20at%204.39.48%20PM.png)
