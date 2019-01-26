@@ -13,7 +13,7 @@ Since most people would not have Linux as primary OS or dualboot, we will first 
 
 ## Installing the Ubuntu on a VM
 
-First, head to [Ubuntu Desktop Download](https://www.ubuntu.com/download/desktop) page, and download Ubuntu 16.04.2 LTS, or whichever is the most recent LTS release. The downloaded file should be an iso. (We need a virtual machine to be able to use this file, don't worry because it doesn't do anything by itself.)
+First, head to [Ubuntu Desktop Download](https://www.ubuntu.com/download/desktop) page, and download Ubuntu 16.04.2 LTS, or whichever is the most recent LTS release, WITH THE VERSION BEGINNING WITH "16.04". The downloaded file should be an iso. (We need a virtual machine to be able to use this file, don't worry because it doesn't do anything by itself.)
 
 Second, go to [CMU Computing Services for VMWare](https://www.cmu.edu/computing/software/all/vmware/index.html). Then click on the quick links on the right to access the VMWare Campus Webstore.
 
