@@ -15,7 +15,7 @@ After login, add **VMWare Workstation 15** to cart, and "buy" it. After which yo
 3. Select "Installer disc image (ISO)", click "Browse" to select the Ubuntu ISO file, click "Open" then "Next".
 4. You have to type in "Full name", "User name" that must only consist of lowercase and numbers then you must enter a password. After you finished, click "Next".
 5. You can type in a different name in "Virtual machine name" or leave as is and select an appropriate location to store the virtual machine by clicking on "Browse" that is next to "Location" -- you should place it in a drive/partition that has at least 20GB of free space. After you selected the location click "OK" then "Next".
-6. In "Maximum disk size" you should allocate at least 20GB for ROS and it's attendant libraries.
+6. In "Maximum disk size" **you should allocate at least 20GB** for ROS and it's attendant libraries. Some files we will be dealing with (ROSBags) may be large
 7. Select "Store virtual disk as a single file" for optimum performance and click "Next".
 8. Click on "Customize" and go to "Memory" to allocate more RAM -- 2GB is the minimum, if possible allocate half your available RAM.
 9. Go to "Processors" and select the "Number of processors" that for a normal computer is 1 and "Number of cores per processor" that is 1 for single core, 2 for dual core, 4 for quad core and so on -- this is to insure optimum performance of the virtual machine.
