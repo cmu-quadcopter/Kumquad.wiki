@@ -18,7 +18,7 @@ source ~/.bashrc
 
 ***
 
-### Error: "E: Unable to locate package ros-kinetic-desktop-full"
+### **<span style="color: red">Error: "E: Unable to locate package ros-kinetic-desktop-full"</span>**
 
 If you get the error message "E: Unable to locate package ros-kinetic-desktop-full" after running "sudo apt install ros-kinetic-desktop-full", check your Ubuntu version: ROS Kinetic does not have a version for Ubuntu 18.
 
