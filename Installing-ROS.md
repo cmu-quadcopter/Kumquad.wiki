@@ -50,9 +50,15 @@ ROS_ETC_DIR=/opt/ros/kinetic/etc/ros
 We care about ``ROS_ROOT`` and ``ROS_PACKAGE_PATH``. Make sure those are set to something before proceeding. They don't need to be set specifically to ``/opt/ros/kinetic/share(/ros)``, but usually will be if you've just installed ROS.
 
 <details><summary>**What to do if you don't see ROS_ROOT and ROS_PACKAGE_PATH set**</summary><p>
+
+***
+
 If you don't see these set, you need to source a ROS setup.*sh file. If you just installed ROS kinetic, then you should have one in /opt/ros/kinetic/, and should be able to source it with the following command:
 
 ```source /opt/ros/kinetic/setup.bash```
+
+***
+
 </p></details>
 
 ### Checking ROS works
