@@ -1,9 +1,14 @@
-## Installing ROS
-Or follow this: http://wiki.ros.org/kinetic/Installation/Ubuntu
+## External Sources
 
-Installing ROS is a relatively streamlined procress involving just a few terminal commands, feel free to copy the commands below one by one into terminal. However, do take a look at the full installation guide listed above to get some context on what's going on.
+Offical ROS installation guide: http://wiki.ros.org/kinetic/Installation/Ubuntu
+
+## Installing ROS
+
+Installing ROS is a relatively streamlined process involving just a few terminal commands, feel free to copy the commands below one by one into the terminal. However, do take a look at the full installation guide listed above to get some context on what's going on.
 
 We use ROS Kinetic.
+
+**If you encounter errors, check below! Common errors and solutions are listed.**
 
 ``` bash
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
@@ -26,6 +31,68 @@ If you get the error message "E: Unable to locate package ros-kinetic-desktop-fu
 
 Done!
 
+## Checking if ROS installed correctly
+
+### Checking your environment variables are set
+
+First, we need to check that your ROS envyronment variables are set. To hear the ROS wiki try to explain why, visit [here](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment#Managing_Your_Environment).
+
+Enter the following command in your terminal: ``printenv | grep ROS`` You should see output that looks like the following:
+
+```ROS_ROOT=/opt/ros/kinetic/share/ros
+ROS_PACKAGE_PATH=/opt/ros/kinetic/share
+ROS_MASTER_URI=http://localhost:11311
+ROSLISP_PACKAGE_DIRECTORIES=
+ROS_DISTRO=kinetic
+ROS_ETC_DIR=/opt/ros/kinetic/etc/ros
+``` 
+
+We care about ``ROS_ROOT`` and ``ROS_PACKAGE_PATH``. Make sure those are set to something before proceeding. They don't need to be set specifically to ``/opt/ros/kinetic/share(/ros)``, but usually will be if you've just installed ROS.
+
+<details><summary>**What to do if you don't see ROS_ROOT and ROS_PACKAGE_PATH set**</summary><p>
+If you don't see these set, you need to source a ROS setup.*sh file. If you just installed ROS kinetic, then you should have one in /opt/ros/kinetic/, and should be able to source it with the following command:
+
+```source /opt/ros/kinetic/setup.bash```
+</p></details>
+
+### Checking ROS works
+
+If the environment variables are set, then you should be able to run ROS commands. For example, try typing the following command into your terminal (this command may take several seconds before you see any output, depending on how fast your setup runs):
+
+```
+roscore
+```
+
+You should eventually see several lines of output that look something like this, and contain no obvious error messages:
+
+```
+... logging to /home/your-username/.ros/log/lots-of-hex-digits/roslaunch-YOUR-COMPUTER-number.log
+Checking log directory for disk usage. This may take awhile.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+started roslaunch server http://YOUR-COMPUTER:number/
+ros_comm version 1.12.12
+
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: kinetic
+ * /rosversion: 1.12.12
+
+NODES
+
+auto-starting new master
+process[master]: started with pid [number]
+ROS_MASTER_URI=http://YOUR-COMPUTER:number/
+setting /run_id to the-same-lots-of-hex-digits
+process[rosout-1]: started with pid [number]
+started core service [/rosout]
+```
+
+If you see this, then you have installed ROS successfully and should now move on to installing the extra pieces that our project will need later. (below on this page)
+
 ## Installing Catkin Tools
 
 Without getting into too much detail, catkin is the build system commonly used with ROS packages, and is necessary and useful to manage multiple ROS packages built from source.
@@ -47,6 +114,6 @@ sudo apt install ros-kinetic-mavros-extras ros-kinetic-turtlebot ros-kinetic-tur
 
 ## Next Steps
 
-You are highly encouraged to read up on the official tutorial series on the ROS website [here](http://wiki.ros.org/ROS/Tutorials).
+You may choose to read up on the official tutorial series on the ROS website [here](http://wiki.ros.org/ROS/Tutorials). These tutorials contain everything you could ever need to know about ROS, but are very long. If you want to save time, read our abbreviated versions on this wiki.
 
-We will cover setting up your ROS workspace and using ROS next time.
+The next steps are setting up your ROS workspace and learning how to use ROS.
