@@ -1,0 +1,31 @@
+**[Home](https://github.com/cmu-quadcopter/Kumquad/wiki)**
+
+
+***
+
+
+**Linux**
+
+* [Installing Linux Locally](https://github.com/cmu-quadcopter/Kumquad/wiki/Installing-Linux-Locally)
+  * [VMWare](https://github.com/cmu-quadcopter/Kumquad/wiki/Installing-Linux-Locally-(VMWare))
+  * [Windows Store](https://github.com/cmu-quadcopter/Kumquad/wiki/WINDOWS:-A-Simpler-Way-to-Install-Ubuntu-(and-checking-if-it-works))
+  * [WSL](https://github.com/cmu-quadcopter/Kumquad/wiki/Installing-Linux-Locally-(WSL))
+* [About Ubuntu and the terminal](https://github.com/cmu-quadcopter/Kumquad/wiki/Useful-Notes-About-Ubuntu-and-Terminal)
+
+
+***
+
+
+**ROS**
+
+* [Installing ROS](https://github.com/cmu-quadcopter/Kumquad/wiki/Installing-ROS)
+* How to Use ROS
+  * [Running Nodes](https://github.com/cmu-quadcopter/Kumquad/wiki/Running-Programs-in-ROS)
+
+
+***
+
+
+**Misc**
+
+* [How to Add to this Wiki](https://github.com/cmu-quadcopter/Kumquad/wiki/How-to-Add-to-This-Wiki)
