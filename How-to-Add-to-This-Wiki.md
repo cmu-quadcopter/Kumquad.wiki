@@ -27,7 +27,26 @@ To navigate the wiki, use the links in the pages or the sidebar (a). If you have
 ![Picture showing how to edit wiki pages](https://www.dropbox.com/s/qvqiy07s8spvf7s/editpage.png?raw=1)
 Editing the page can be done via a simple [WYSINWYG](https://xkcd.com/1341/) text editor interface on the GitHub website. At the top, one can enter the page name. Below, standard editor commands are offered as buttons (headings, links, images, bold, italics, code, unsorted and sorted lists, blockquotes, and horizontal rule), and an edit mode can be chosen, with Markdown as the default (b). Below you may type the contents of the page (c), and below this is an area to write an edit message for the page (d), git commit style. These messages and previous versions of the page can be seen in the page history (e). Using the Write/Preview selection (f), you can see the results of your edits before saving the page.
 
+## Examples of some useful stuff
+
+### Hidden content that you click to expand
+
+```
+<details><summary>title text</summary><p>
+
+hidden text
+
+</p></details>
+```
+
+==renders to==>
+
+<details><summary>title text</summary><p>
+
+hidden text
+
+</p></details>
+
 ## Other things to add in future
 
 * How to add pictures
-* How to do spoiler tags
