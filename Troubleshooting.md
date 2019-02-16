@@ -7,6 +7,7 @@ source /opt/ros/kinetic/setup.bash
 
 If it is not, add it. If it is and there are lines after it, comment out the lines after it.
 Then type <esc> :wq to exit vim. In Ubuntu, run source ~/.bashrc
+
 Then try running roscore again. 
 
 # Problems elsewhere
