@@ -1,9 +1,7 @@
-Recording and playing back data
+Usage: Recording and playing back data without needing quad
 Description: This tutorial will teach you how to record data from a running ROS system into a .bag file, and then to play back the data to produce similar behavior in a running system
 
 Keywords: data, rosbag, record, play, info, bag
-
-Tutorial Level: BEGINNER
 
 Contents
 Recording data (creating a bag file)
@@ -106,7 +104,5 @@ In the previous section you may have noted that the turtle's path may not have e
 Credit: http://wiki.ros.org/rosbag/Tutorials/Recording%20and%20playing%20back%20data
 
 
-Rvis
-Ros print
 
 
