@@ -160,7 +160,7 @@ The following variables are available:
  * topic: name of topic
  * m: message
  * t: time of message (t.secs, t.nsecs)
-``
+```
 To create our new bag file we want to filter on the basis of topic name - we can see from the usage instructions that the variable "topic" can be used in the filtered expression. We want to filter the messages which have a topic name of /turtle1/command_velocity. Execute the following command:
 
 ```
@@ -169,6 +169,7 @@ rosbag filter <your bagfile> turtlecom.bag 'topic == "/turtle1/command_velocity"
 If you run  rosbag info on turtlecom.bag. You should see a single topic for command_velocity.
 
 Suppose further that we want to test a control algorithm on only left turns in turtlesim. The following command will pass turtlecom.bag through a filter that removes any references to commands with right (negative in angular velocity) values:
+
 ```
 rosbag filter turtlecom.bag left_only.bag "m.angular >= 0"
 ```
