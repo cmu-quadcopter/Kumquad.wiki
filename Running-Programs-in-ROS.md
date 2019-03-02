@@ -116,4 +116,4 @@ This shows that our node “turtlesim” is running in the background.
 
 ## Conclusion
 
-Congratulations, you have learn how to run nodes and see which nodes are running with ROS. In our next tutorial, we will learn how nodes communicate by driving our turtles around.
+Congratulations, you have learn how to run nodes and see which nodes are running with ROS. In our next tutorial, we will learn how nodes communicate by driving our turtles around: [Communicating Between ROS Nodes](https://github.com/cmu-quadcopter/Kumquad/wiki/Communicating-Between-ROS-Nodes)
