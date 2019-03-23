@@ -1,0 +1,43 @@
+
+###  Official Instructions: [ROS Wiki](http://wiki.ros.org/kinetic/Installation) 
+#### 1) Navigate to Microsoft Store
+#### 2) Search for "Ubuntu 16.04"
+#### 3) Scroll down and click on the app named "Ubuntu 16.04 LTS" 
+###      NOTE: THIS SOFTWARE SHOULD BE FREE 
+![Microsoft Store](https://drive.google.com/file/d/1MiiKUBbG0F9-w-gfKtyyvcswX4aWWzLz/view?usp=sharing)
+#### 4) Install, Launch, and set your password (Remember it because you will need it later).
+#### 5) You should be done! Now proceed to "[Installing ROS](https://github.com/cmu-quadcopter/Kumquad/wiki/Installing-ROS)"
+
+
+# Checking if this works for our purposes:
+
+## ROS INSTALLATION
+This works exactly the same way that one would install ROS as per the page "Installing ROS"
+
+## ROS TUTORIALS
+This setup has so far been working for the ROS Tutorials. There are some things you have to do if you would like to run any graphical software (GUIs), however. See "GUIs with Ubuntu on Windows".
+
+## RUNNING THE QUADCOPTER
+To be determined!
+
+##GUIs with Ubuntu on Windows
+If you would like to run any nodes which use GUIs (e.g. turtlesim) using Ubuntu, you will most likely get an error that says something like:
+
+QXcbConnection: Could not connect to display
+Aborted (core dumped)
+
+The reason for this, on a really high level, is that Ubuntu is not the native terminal for Windows, so it cannot directly access all native graphics rendering capabilities. You will need to use an auxiliary software to access these capabilities.
+
+This software is some form of XServer for Windows. There are different ways you can get (or may already have) this software.
+
+(1) If you have installed MobaXTerm, or another software that has an 'X' in it and is used for bash-related purposes, you may see the following symbol in the program:
+
+![XServerImage](https://github.com/cmu-quadcopter/wiki-photos/blob/master/XServerImage.JPG?raw=true)
+
+If so, then you may wish to try clicking on that symbol and discovering whether you can control an XServer being on or off using settings in this program. If so, set the setting to "on" and leave that program running while you use Ubuntu with GUIs.
+
+(2) Download the XServer software from:
+
+Directions coming soon!
+
+
