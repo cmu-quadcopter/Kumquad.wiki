@@ -20,7 +20,7 @@ This setup has so far been working for the ROS Tutorials. There are some things 
 ## RUNNING THE QUADCOPTER
 To be determined!
 
-##GUIs with Ubuntu on Windows
+## GUIs with Ubuntu on Windows
 If you would like to run any nodes which use GUIs (e.g. turtlesim) using Ubuntu, you will most likely get an error that says something like:
 
 QXcbConnection: Could not connect to display
@@ -43,3 +43,7 @@ If so, then you may wish to try clicking on that symbol and discovering whether 
 (b) Downloading XMing XServer. Site for Directions: [https://accc.uic.edu/answer/how-do-i-install-and-configure-x-server-xming](https://accc.uic.edu/answer/how-do-i-install-and-configure-x-server-xming)
 
 Disclaimer: Please Please Please, for any software you ever download, make an informed decision of what software to download onto your computer and when! Know which version to download, what this may conflict with, and make sure you trust the software provider.
+
+
+## Now, before you run any GUI programs, run the following line in Ubuntu, and you should be solid! 
+export DISPLAY=:0
