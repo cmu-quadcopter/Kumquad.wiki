@@ -4,7 +4,7 @@
 #### 2) Search for "Ubuntu 16.04"
 #### 3) Scroll down and click on the app named "Ubuntu 16.04 LTS" 
 ###      NOTE: THIS SOFTWARE SHOULD BE FREE 
-![Microsoft Store](https://drive.google.com/file/d/1MiiKUBbG0F9-w-gfKtyyvcswX4aWWzLz/view?usp=sharing)
+![Microsoft Store](https://github.com/cmu-quadcopter/wiki-photos/blob/master/Microsoft%20Store.PNG?raw=true)
 #### 4) Install, Launch, and set your password (Remember it because you will need it later).
 #### 5) You should be done! Now proceed to "[Installing ROS](https://github.com/cmu-quadcopter/Kumquad/wiki/Installing-ROS)"
 
