@@ -36,8 +36,10 @@ This software is some form of XServer for Windows. There are different ways you 
 
 If so, then you may wish to try clicking on that symbol and discovering whether you can control an XServer being on or off using settings in this program. If so, set the setting to "on" and leave that program running while you use Ubuntu with GUIs.
 
-(2) Download the XServer software from:
+(2) Download the XServer software by either:
 
-Directions coming soon!
+(a) Downloading MobaXterm. This may be helpful if you wish to have another software to allow you to SSH in the future. Site: [https://mobaxterm.mobatek.net/download.html](https://mobaxterm.mobatek.net/download.html)
 
+(b) Downloading XMing XServer. Site for Directions: [https://accc.uic.edu/answer/how-do-i-install-and-configure-x-server-xming](https://accc.uic.edu/answer/how-do-i-install-and-configure-x-server-xming)
 
+Disclaimer: Please Please Please, for any software you ever download, make an informed decision of what software to download onto your computer and when! Know which version to download, what this may conflict with, and make sure you trust the software provider.
