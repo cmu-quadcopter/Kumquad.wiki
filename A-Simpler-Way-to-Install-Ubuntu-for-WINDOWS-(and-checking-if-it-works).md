@@ -38,7 +38,8 @@ If so, then you may wish to try clicking on that symbol and discovering whether 
 
 (2) Download the XServer software by either:
 
-(a) Downloading MobaXterm. This may be helpful if you wish to have another software to allow you to SSH in the future. Site: [https://mobaxterm.mobatek.net/download.html](https://mobaxterm.mobatek.net/download.html)
+(a) Downloading MobaXterm. This may be helpful if you wish to have another software to allow you to SSH in the future. Please download the free version, not the one you have to pay money for!
+Site: [https://mobaxterm.mobatek.net/download.html](https://mobaxterm.mobatek.net/download.html)
 
 (b) Downloading XMing XServer. Site for Directions: [https://accc.uic.edu/answer/how-do-i-install-and-configure-x-server-xming](https://accc.uic.edu/answer/how-do-i-install-and-configure-x-server-xming)
 
