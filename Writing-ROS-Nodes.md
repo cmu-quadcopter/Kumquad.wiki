@@ -151,4 +151,107 @@ int main(int argc, char **argv)
 
 # Creating a subscriber node
 
-<work in progress>
+## Contextual
+
+Now that we have a node that publishes messages over some topic, the next step is to create nodes that reads the messages. We call this node the subscriber node, and it listens to a given topic.
+
+## How to do it
+
+It turns out that creating a subscriber node is relatively simple compared to the subscriber. First, we will want to create a new file, called ``listener.cpp``
+
+In this file, we want a couple of includes, namely 
+```
+#include “ros/ros.h”
+#include std_msgs/String.h”
+```
+Which we have seen before.
+
+Next, we will create a callback function:
+```
+void chatterCallback(const std_msgs::String::ConstPtr& msg)
+{
+	ROS_INFO(“I heard: [%s]”, msg->data.c_str());
+}
+```
+
+This callback function will be used later. Essentially, any time a message is published to a topic, this function will be called with the argument ``msg`` containing the message. The argument is a pointer type, so we need to dereference it by ``->``. It then simply prints out what the message it received was.
+
+Next, we define the main function similarly to any other c++ program:
+```
+int main(int argc, char **argv)
+{
+	...
+}
+```
+Inside this main method, we need to call ``ros::init(argc, argv, “listener”);`` Remember that we need to call this function at the start of any ROS node in order to use ROS functionalities. We gave this node the name “listener”.
+
+Next, we create the NodeHandle as usual: ``ros::NodeHandle n;``
+
+Similarly to the advertise call that we used in the publisher, we will use the analogous subscribe function. 
+
+The line of code is ``ros::Subscriber sub = n.subscribe(“chatter”, 1000, chatterCallback);`` 
+This subscribe function takes in three arguments. The first is the topic name, which we called “chatter” in the publisher node. The ``1000`` is again the buffer size, which we don’t really need to worry about. In the third argument, we pass in our ``chatterCallback`` function that we created earlier. The master ROS node will call ``chatterCallback`` whenever any message is published to the topic that is subscribing to, which is “chatter”, with the message as the argument.
+
+Finally, we have ``ros::spin();`` This calls message callbacks as fast as possible, which is how it waits for the messages to arrive. If there isn’t much to do, it won’t use much CPU.
+
+And that’s our subscriber node!
+
+Here is the complete code:
+```
+#include “ros/ros.h”
+#include std_msgs/String.h”
+void chatterCallback(const std::msgs::String::ConstPtr& msg)
+{
+	ROS_INFO(“I heard: [%s]”, msg->data.c_str());
+}
+int main(int argc, char **argv)
+{
+	ros::init(argc, argv, “listener”);
+	ros::NodeHandle n;
+	ros::Subscriber sub = n.subscribe(“chatter”, 1000, chatterCallback); 
+	ros::spin();
+}
+```
+
+# Building and Running nodes
+
+## Contextual
+We’ve written our two nodes, and now the only thing left is to how to build and run these nodes. 
+
+## How to do it
+
+Your project directory should look something like this:
+``catkin_ws/src/quad_tutorials/src/…``
+
+Note that ``catkin_ws/src/`` has a ``CMakeLists.txt``, and ``catkin_ws/src/quad_tutorials/`` also has a ``CMakeLists.txt``. We want to edit the **inner** file (the one in ``catkin_ws/src/quad_tutorials/``)
+
+In ``catkin_ws/src/quad_tutorials/CMakeLists.txt``, scroll all the way to the bottom.
+
+Add the following two lines:
+```
+add_executable(talker src/talker.cpp)
+target_link_libraries(talker ${catkin_LIBRARIES}}
+```
+
+The first line instructs catkin to create an executable called ``talker`` from the publisher node that we wrote whenever we make this package. The second line tells catkin the libraries that are needed when compiling this executable (``${catkin_LIBRARIES}`` is a variable standing in for a longer list of libraries that were set as standard for this package higher up in this same file; you don't need to understand this in-depth until you are making your own packages, we took care of it when we created this file for the github starter workspace you downloaded).
+
+These two lines are required for every node that we want to build and run, so do the same thing for the subscriber node and call the executable ``listener``
+
+Now go back to ``catkin_ws/`` and run ``catkin_make``, which will build the project. The last two lines of output after it runs should have
+```
+Built target listener
+Built target talker
+```
+
+This means that the project has built successfully. Now let’s run the nodes we wrote!
+
+First run source ``devel/setup.bash`` which is required every time you recompile or open a new terminal.
+
+Then run ``roscore`` which will start the master node.
+
+In a new terminal, first run ``source devel/setup.bash`` again. Then run 
+``rosrun quad_tutorials talker``, which will start your publisher node. You should see a continuous stream of Hello World prints.
+
+In a new terminal, source the setup file in the devel directory again, and run ``rosrun quad_tutorials listener``, now you should see a continuous stream of “I heard…” succeeded by a number that should be the same as the other terminal, which means that the two nodes are talking to each other! Congratulations, this concludes the ROS node tutorials!
+
+🎉🎉🎉
