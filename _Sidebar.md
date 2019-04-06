@@ -22,6 +22,7 @@
 * [How to Use ROS](https://github.com/cmu-quadcopter/Kumquad/wiki/Our-ROS-Tutorials)
   * [Running Nodes](https://github.com/cmu-quadcopter/Kumquad/wiki/Running-Programs-in-ROS)
   * [Node Communication](https://github.com/cmu-quadcopter/Kumquad/wiki/Communicating-Between-ROS-Nodes)
+  * [Writing ROS Nodes](https://github.com/cmu-quadcopter/Kumquad/wiki/Writing-ROS-Nodes)
   * [Using rosbags](https://github.com/cmu-quadcopter/Kumquad/wiki/Using-rosbags)
 
 
