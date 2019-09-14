@@ -2,6 +2,8 @@
 
 This is the landing page for the project wiki and provides an outline of the documentation for easy reference, as well as a quick summary of the project. This is maintained as reference material for those working on the CMU quadcopter project in roboclub.
 
+**If you're trying to get up to speed with the project, check out** [Everything You Need to Know to Start Working with the Quad](https://github.com/cmu-quadcopter/Kumquad/wiki/Everything-You-Need-to-Know-to-Start-Working-with-the-Quad)
+
 ### In this page:
 * [Kumquad Overview](https://github.com/cmu-quadcopter/Kumquad/wiki#kumquad-overview)
 * [Project Summary](https://github.com/cmu-quadcopter/Kumquad/wiki#project-summary)
