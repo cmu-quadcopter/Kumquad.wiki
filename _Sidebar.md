@@ -1,5 +1,6 @@
 **[Home](https://github.com/cmu-quadcopter/Kumquad/wiki)**
 
+* [Starting Tutorials](https://github.com/cmu-quadcopter/Kumquad/wiki/Everything-You-Need-to-Know-to-Start-Working-with-the-Quad)
 
 ***
 
