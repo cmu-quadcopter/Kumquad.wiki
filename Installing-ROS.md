@@ -21,6 +21,8 @@ echo "source /opt/ros/kinetic/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
 
+NOTE: If you experience issues with the ```sudo apt update``` command, it is possible that the key is outdated. Please refer to the setting up your key section on the official ros website: http://wiki.ros.org/kinetic/Installation/Ubuntu
+
 ***
 
 
