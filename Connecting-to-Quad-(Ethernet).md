@@ -17,4 +17,12 @@
 5. Set IP address: get a different IP Address from others 10.0.0.X(NOT X=1, as that is the quad)
 6. Set subnet mask 255.255.255.0
 7. Close all networking windows, clicking “ok” or “accept” whenever possible
+## Connect to Quad:
+1. In Linux: 
+```
+>> ssh robot@10.0.0.1
+>>Password: >> robot
+```
+2. Accept the key, if first time
+![](https://github.com/cmu-quadcopter/wiki-photos/blob/master/StartQuad6.png)
 
