@@ -1,3 +1,7 @@
+# *Use Ubuntu 16.04*
+
+ROS Kinetic works with Ubuntu 16.04. If you're running Linux, but not 16.04, check whether ROS Kinetic is compatable with what you're running before going further.
+
 # Linux Install for CMU Quadcopter Group
 
 for original documentation, consult:
