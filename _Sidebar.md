@@ -29,7 +29,7 @@
 
 ***
 **Running the Quad**
-* [Starting the Quad] (https://github.com/cmu-quadcopter/Kumquad/wiki/Running-the-Quad)
+* [Starting the Quad](https://github.com/cmu-quadcopter/Kumquad/wiki/Running-the-Quad)
 ***
 
 **Misc**
