@@ -99,7 +99,9 @@ The count will be used to vary our messages. The while loop runs while ``ros::ok
 returns true, which is when the node is still running. Some instances where  ``ros::ok()`` will return false are if we press ``ctrl + c`` in the terminal or all ``ros::NodeHandle`` have been destroyed.
 
 In the first line of the while loop, create a ``std_msgs::String`` object by writing
-```std_msgs::String msg;```
+```
+std_msgs::String msg;
+```
 This message type has only one field: data. We can stuff this object with data and then publish it.
 
 Now, inside the loop, 
