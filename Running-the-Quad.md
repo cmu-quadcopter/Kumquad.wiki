@@ -40,4 +40,6 @@ Ignore the error messages for:
 [ INFO] [1550959258.169098639]: OpenGl version: 3 (GLSL 1.3).
 Couldn't find an AF_INET address for [robot-UP-CHT01]
 ```
-For April Tag: add -> TF, add -> image
+### For April Tag:
+1. add -> TF
+2. add -> image
