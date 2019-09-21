@@ -95,7 +95,7 @@ Now we will start another node that clearly runs a program, so you can see how t
 
 ### How to do it
 
-_**NOTE:**_ to run turtlesim_node, you need a way of displaying graphical output. If you set up an environment that only allows a terminal, figure out how to let that terminal show GUIs.
+_**NOTE:**_ to run turtlesim_node, you need a way of displaying graphical output. If you set up an environment that only allows a terminal (such as WSL), go to https://github.com/cmu-quadcopter/Kumquad/wiki/A-Simpler-Way-to-Install-Ubuntu-for-WINDOWS-(and-checking-if-it-works) to the 'GUI's with Ubuntu on Windows' section to see how to install an XServer.
 
 ``rosrun`` allows you to use the package name to directly run a node within a package (without having to know the package path). 
 Usage:
