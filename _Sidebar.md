@@ -30,7 +30,7 @@
 ***
 **Running the Quad**
 * [Starting the Quad](https://github.com/cmu-quadcopter/Kumquad/wiki/Running-the-Quad)
- * [Setting up Connection to Quad](https://github.com/cmu-quadcopter/Kumquad/wiki/Setting-up-Connection-to-Quad)
+ * [Setting up Connection(Ethernet) to Quad](https://github.com/cmu-quadcopter/Kumquad/wiki/Setting-up-Connection-(Ethernet)-to-Quad)
  * [Connecting to Quad (Wifi&ssh)](https://github.com/cmu-quadcopter/Kumquad/wiki/Connecting-to-Quad-(Wifi&ssh))
 ***
 
