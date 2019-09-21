@@ -16,7 +16,9 @@ $local >>rostopic list
 ```
 ### Wifi:
 ```
-$local >>export ROS_MASTER_URI=http://EFANG_ODROID.WV.CC.CMU.EDU:11311
+$local >>export ROS_MASTER_URI=http://EFANG_ODROID.WV.CC.CMU.EDU:11311 #idk maybe this one
+$local >>export ROS_MASTER_URI=http://quad-wleemoor.WV.CC.CMU.EDU:11311 #idk maybe this one
+
 $local >>rostopic list
 ```
 ## Running the quad:
