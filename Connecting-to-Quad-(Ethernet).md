@@ -1,4 +1,4 @@
-# Setting up Connection to Quad
+# Connecting to Quad (Ethernet)
 
 ## Ethernet:
 1. Connect an ethernet cable between the quad and your computer  
