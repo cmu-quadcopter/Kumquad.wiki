@@ -24,5 +24,6 @@
 >>Password: >> robot
 ```
 2. Accept the key, if first time
-![](https://github.com/cmu-quadcopter/wiki-photos/blob/master/StartQuad6.png)
+![](https://github.com/cmu-quadcopter/wiki-photos/blob/master/StartQuad06.png)
+3. Should see above if succesful
 
