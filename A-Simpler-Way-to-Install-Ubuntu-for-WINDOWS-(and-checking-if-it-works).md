@@ -41,7 +41,11 @@ If so, then you may wish to try clicking on that symbol and discovering whether 
 (a) Downloading MobaXterm. This may be helpful if you wish to have another software to allow you to SSH in the future. Please download the free version, not the one you have to pay money for!
 Site: [https://mobaxterm.mobatek.net/download.html](https://mobaxterm.mobatek.net/download.html)
 
-(b) Downloading XMing XServer. Site for Directions: [https://accc.uic.edu/answer/how-do-i-install-and-configure-x-server-xming](https://accc.uic.edu/answer/how-do-i-install-and-configure-x-server-xming)
+(b) Downloading XMing XServer. Site for Directions: [https://sourceforge.net/projects/xming/](https://sourceforge.net/projects/xming/)
+1. After downloading from sourceforge, choose multiple windows and display number = 0 (then press next button)
+2. Then start no client (press next button)
+3. Don't touch anything on the this page
+4. Your done, it will be running in the background (can tell by pressing the little arrow on the bottom right of the taskbar)
 
 Disclaimer: Please Please Please, for any software you ever download, make an informed decision of what software to download onto your computer and when! Know which version to download, what this may conflict with, and make sure you trust the software provider.
 
