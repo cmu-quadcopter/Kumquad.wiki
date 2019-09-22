@@ -4,14 +4,14 @@ In the following sections, and in the future, almost all development work will b
 
 ### Ubuntu
 
-* (From Mac) All <kbd>CMD</kbd> based keyboard shortcuts in Ubuntu uses <kbd>CTRL</kbd> instead. e.g. <kbd>CMD</kbd>+<kbd>C</kbd> -> <kbd>CTRL</kbd>+<kbd>C</kbd>
-* The Dashboard on the top left can be openned to search for applications and files similar to Windows Menu SearchBar or Mac Spotlight Search.
-* The terminal can be openned by the keyboard shortcut: <kbd>CTRL</kbd>+<kbd>ALT</kbd>+<kbd>T</kbd>
-* Applications can be locked to the Launchbar in a similar fashion as both other OS's.
+* (For Mac users) All <kbd>CMD</kbd> based keyboard shortcuts in Ubuntu uses <kbd>CTRL</kbd> instead. e.g. <kbd>CMD</kbd>+<kbd>C</kbd> -> <kbd>CTRL</kbd>+<kbd>C</kbd>
+* The Dashboard on the top left can be opened to search for applications and files similar to Windows Menu SearchBar or Mac Spotlight Search.
+* The terminal can be opened by the keyboard shortcut: <kbd>CTRL</kbd>+<kbd>ALT</kbd>+<kbd>T</kbd>
+* Applications can be locked to the Launcher by right-clicking on their icon, in a similar fashion as both other OS's.
 
 ### Terminal
 
-* man [whatever] -> brings you to the documentation on any command
+* man [name of command] -> brings you to the documentation of any command
 
 ![man!](https://raw.githubusercontent.com/eric1221bday/CMU_Quadcopter_Documentation/master/gif/man.gif)
 
@@ -37,9 +37,9 @@ In the following sections, and in the future, almost all development work will b
 
 * [sudo] apt install [package] -> As of 16.04 the command to install packages and programs in Ubuntu, may require sudo
 * pressing the up and down arrow keys shows all previous commands, helpful with repeating long commands
-* incomplete commands or file paths can be autcompleted by pressing <kbd>TAB</kbd>, two <kbd>TAB</kbd> presses will reveal multiple options if there are any
+* incomplete commands or file paths can be autocompleted by pressing <kbd>TAB</kbd>, two <kbd>TAB</kbd> presses will reveal multiple options if there are any
 * copying and pasting in terminal uses <kbd>CTRL</kbd>+<kbd>SHIFT</kbd>+<kbd>C</kbd> and <kbd>CTRL</kbd>+<kbd>SHIFT</kbd>+<kbd>V</kbd>
 * <kbd>CTRL</kbd>+<kbd>C</kbd> in terminal stops any program running on the current terminal
 * <kbd>CTRL</kbd>+<kbd>SHIFT</kbd>+<kbd>T</kbd> opens a new tab on the terminal
-* ~/.bashrc -> the bashrc file is a bash script that executes everytime a new terminal instance is openned, useful for storing environmental variables or commonly run setup scripts
+* ~/.bashrc -> the bashrc file is a bash script that executes every time a new terminal instance is opened, useful for storing environmental variables or commonly run setup scripts
 
