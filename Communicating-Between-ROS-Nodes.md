@@ -131,3 +131,6 @@ Now, clicking anywhere on the window of the terminal in which we run the turtle_
 ## Conclusion
 
 Now we have learned what ROS nodes are, how to run them, and how they communicate between each other, even going so far as to write and publish our own messages for the ``turtlesim`` node to read. At this point, we are ready to start writing programs with ROS, as we will do in our next tutorial.
+
+## Optional Tip: Too Many Terminals!
+You've probably noticed that many of these commands will occupy the terminal until you stop them with <kbd>Ctrl-C</kbd>. This means that you have to open a new terminal window whenever you want to run another command. If you find that your desktop gets too cluttered with terminal windows, an alternative is to open the new terminals as tabs under the same window. This lets you have multiple terminals open at once, all organized in one window. Using the keyboard shortcut <kbd>Ctrl-Shift-T</kbd> in a terminal window will create a new tab. In case <kbd>Ctrl-Shift-T</kbd> doesn't work for you, you can either open a new tab through the menubar with ``File > Open Terminal``, or  set a new shortcut with ``Edit > Preferences > Shortcuts``.
