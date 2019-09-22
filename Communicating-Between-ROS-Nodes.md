@@ -25,7 +25,7 @@ Reading from keyboard
 Use arrow keys to move the turtle.
 ```
 
-Go ahead and use the arrow keys in the terminal you just started the the ``turtle_teleop_key`` node in. You should see the turtle move around. The ``turtle_teleop_key`` node is sending instructions to the ``turtlesim`` node which is accordingly moving the turtle.
+Go ahead and use the arrow keys in the terminal you just started the ``turtle_teleop_key`` node in. You should see the turtle move around. The ``turtle_teleop_key`` node is sending instructions to the ``turtlesim`` node which is accordingly moving the turtle.
 
 ## How does TurtleSim Hear Commands from Turtle_Teleop_Key?
 
