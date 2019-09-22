@@ -27,7 +27,7 @@ Make sure you are in ``quad_tutorial/catkin_ws`` and run ``catkin_make``. ``catk
 
 After you have run this command, you should see the ``build`` and ``devel`` directories in addition to ``src``. These directories contain information specific to your computer, and so we needed to generate them locally rather than prepackaging them on the github. If these don’t now exist inside ``quad_tutorial/catkin_ws``, then something went wrong.
 
-Now enter the command ``source devel/setup.bash``. You always need to do this (called “sourcing the workspace”) whenever you re-make the workspace (by, for example, re-compiling your code) or switch to a new workspace (by, for example, opening a new terminal). This is what tells ROS what context it should understand your terminal commands in, and forgetting to source the correct workspace is one of the most common causes of errors with ROS terminal commands (for example, if you write code but don’t source the workspace it’s in, ROS won’t know it exists).
+Now enter the command ``source devel/setup.bash``. This is called "sourcing the workspace", which you need to so whenever you open a new terminal, before you're able to run ROS commands in that terminal. This is what tells ROS what context it should understand your terminal commands in, and forgetting to source the correct workspace is one of the most common causes of errors with ROS terminal commands (for example, if you write code but don’t source the workspace it’s in, ROS won’t know it exists). If you often forget this step or find it annoying to manually perform, there's an alternative described at the end of this article.
 
 We are going to be writing our code as a package called ``quad_tutorials``. You might have seen this mentioned in the text output during ``catkin_make``. Let’s make sure this package exists and has been recognized properly.
 
@@ -97,9 +97,9 @@ This ``advertise`` function call communicates with the ROS Master node with this
 
 Afterwards, add the line
 ```
-ros::Rate loop_rate(10);
+ros::Rate loop_rate(2);
 ```
-We will use this object to help us publish messages 10 times a second.
+We will use this object to publish 2 messages every second.
 
 We have now set up the tools necessary to publish messages, so we will proceed by setting up a while loop to publish messages. 
 ```
@@ -121,7 +121,7 @@ This message type has only one field: data. We can stuff this object with data a
 Now, inside the loop, 
 ```
 std::stringstream ss;
-ss << “hello world ” << count;
+ss << “Hello World ” << count;
 msg.data = ss.str(); 
 ```
 
@@ -150,7 +150,7 @@ The second-to-final line of our while loop is
 ```
 loop_rate.sleep();
 ```
-This makes the loop wait for a certain amount of time in order to achieve our 10 messages per second. Finally, add
+This makes the loop wait for a certain amount of time, in order to achieve a rate of 2 messages per second. Finally, add
 ```
 count++;
 ```
@@ -167,13 +167,13 @@ int main(int argc, char **argv) {
     ros::init(argc, argv, "talker");
     ros::NodeHandle n; 
     ros::Publisher pub = n.advertise<std_msgs::String>(“chatter”, 1000);
-    ros::Rate loop_rate(10);
+    ros::Rate loop_rate(2);
 
     int count = 0;
     while(ros::ok()){
         std_msgs::String msg;
         std::stringstream ss;
-        ss << “hello world ” << count;
+        ss << “Hello World ” << count;
         msg.data = ss.str(); 
         pub.publish(msg);
         ROS_INFO("%s", msg.data.c_str());
@@ -296,13 +296,18 @@ Built target talker
 
 This means that the project has built successfully. Now let’s run the nodes we wrote!
 
-First run ``source devel/setup.bash`` which is required every time you open a new terminal.
-
-Then run ``roscore`` which will start the master node.
+First run ``source devel/setup.bash`` which is required every time you open a new terminal. Then, run ``roscore``, which will start the master node.
 
 In a new terminal, move to ``catkin_ws/`` and ``source devel/setup.bash`` again. Then run 
 ``rosrun quad_tutorials talker``, which will start your publisher node. You should see a continuous stream of Hello World prints.
 
-In a new terminal, ``source`` the setup file in the ``catkin_ws/devel`` directory again, and run ``rosrun quad_tutorials listener``. Now, you should see a continuous stream of “I heard...” followed by the output of the other terminal, which means that the two nodes are talking to each other! Congratulations, this concludes the ROS node tutorials!
+In a new terminal, move to ``catkin_ws/`` and ``source`` the setup file ``devel/setup.bash`` again, and run ``rosrun quad_tutorials listener``. Now, you should see a continuous stream of “I heard...” followed by the output of the other terminal, which means that the two nodes are talking to each other! Congratulations, this concludes the ROS node tutorials!
 
-🎉🎉🎉
+## [Optional Tip] Automatically Source ``devel/setup.bash``
+Having to switch to the ``catkin_ws/`` directory and type ``source devel/setup.bash`` every time can be repetitive and cumbersome. A workaround is to open your ``~/.bashrc`` file with a text editor, and add the following line:
+```
+source /path/to/catkin_ws/devel/setup.bash
+```
+Here, ``/path/to/`` should be replaced with the full path to the ``catkin_ws`` workspace on your computer. Save the changes you made to ``~/.bashrc``. Now, any terminal you open will automatically source ``devel/setup.bash``, so you can immediately run commands like ``roscore`` or ``rosrun quad_tutorials talker`` without having to worry about the setup. Keep in mind that you still have to run ``catkin_make`` in the ``catkin_ws/`` directory to compile after making any changes to your code. Also, note that the changes to ``~/.bashrc`` will only take effect on newly opened terminals, not ones that are already open. Either close your current terminal and open a new one, or type ``source ~/.bashrc`` in your current terminal.
+
+If you switch to another catkin workspace later on, you'll have to add a similar line to your ``~/.bashrc`` file, replacing ``/path/to/`` with the path to the new catkin workspace.
