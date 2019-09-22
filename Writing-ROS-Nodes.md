@@ -304,7 +304,7 @@ In a new terminal, move to ``catkin_ws/`` and ``source devel/setup.bash`` again.
 In a new terminal, move to ``catkin_ws/`` and ``source`` the setup file ``devel/setup.bash`` again, and run ``rosrun quad_tutorials listener``. Now, you should see a continuous stream of “I heard...” followed by the output of the other terminal, which means that the two nodes are talking to each other! Congratulations, this concludes the ROS node tutorials!
 
 ## [Optional Tip] Automatically Source ``devel/setup.bash``
-Having to switch to the ``catkin_ws/`` directory and type ``source devel/setup.bash`` every time can be repetitive and cumbersome. A workaround is to open your ``~/.bashrc`` file with a text editor, and add the following line:
+Having to switch to the ``catkin_ws/`` directory and type ``source devel/setup.bash`` every time can be repetitive and cumbersome. One workaround is to open your ``~/.bashrc`` file with a text editor, and add the following line:
 ```
 source /path/to/catkin_ws/devel/setup.bash
 ```
