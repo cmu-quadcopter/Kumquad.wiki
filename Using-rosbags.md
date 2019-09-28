@@ -11,8 +11,9 @@ Keywords: data, rosbag, record, play, info, bag
 * Examining and playing the bag file
 * Recording a subset of the data
 * The limitations of rosbag record/play
-* Recording data (creating a bag file)
-* This section of the tutorial will instruct you how to record topic data from a running ROS system. The topic data will be accumulated in a bag file.
+
+## Recording data (creating a bag file)
+This section of the tutorial will instruct you how to record topic data from a running ROS system. The topic data will be accumulated in a bag file.
 
 ### Instructions ### 
 First, execute the following commands in separate terminals:
@@ -32,7 +33,8 @@ Use arrow keys to move the turtle.
 ```
 
 Pressing the arrow keys on the keyboard should cause the turtle to move around the screen. Note that to move the turtle you must have the terminal from which you launched turtlesim selected and not the turtlesim window.
-Recording all published topics
+
+## Recording all published topics
 First lets examine the full list of topics that are currently being published in the running system. To do this, open a new terminal and execute the command:
 
 `rostopic list -v`
@@ -65,7 +67,8 @@ Here we are just making a temporary directory to record data and then running ro
 
 Move back to the terminal window with turtle_teleop and move the turtle around for 10 or so seconds.
 In the window running rosbag record exit with a Ctrl-C. Now examine the contents of the directory ~/bagfiles. You should see a file with a name that begins with the year, date, and time and the suffix .bag. This is the bag file that contains all topics published by any node in the time that rosbag record was running.
-Examining and playing the bag file
+
+## Examining and playing the bag file
 
 Now that we've recorded a bag file using rosbag record we can examine it and play it back using the commands rosbag info and rosbag play. First we are going to see what's recorded in the bag file. We can do the info command -- this command checks the contents of the bag file without playing it back. Execute the following command from the bagfiles directory:
 ```
@@ -143,7 +146,7 @@ types:       geometry_msgs/Twist [9f195f881246fdfa2798d1d3eebca84a]
 topics:      /turtle1/cmd_vel    23 msgs    : geometry_msgs/Twist
              /turtle1/pose      790 msgs    : turtlesim/Pose
 ```
-The limitations of rosbag record/play
+## The limitations of rosbag record/play
 In the previous section you may have noted that the turtle's path may not have exactly mapped to the original keyboard input - the rough shape should have been the same, but the turtle may not have exactly tracked the same path. The reason for this is that the path tracked by turtlesim is very sensitive to small changes in timing in the system, and rosbag is limited in its ability to exactly duplicate the behavior of a running system in terms of when messages are recorded and processed by rosrecord, and when messages are produced and processed when using rosplay. For nodes like turtlesim, where minor timing changes in when command messages are processed can subtly alter behavior, the user should not expect perfectly mimicked behavior.
 
 
