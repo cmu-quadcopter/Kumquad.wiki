@@ -10,7 +10,7 @@
 3. Fill in as below, but get a different IP Address from others 10.0.0.X(check [this spreadsheet](https://docs.google.com/spreadsheets/d/1L6ZIkSBuG2rrW2nFRWOxJlAvK0LL87SY-ZD3bQavE3M/edit#gid=0) for your X)  
 ![](https://github.com/cmu-quadcopter/wiki-photos/blob/master/StartQuad5.png)
 ### Windows:
-1. Control Panel\Network and Internet\Network and Sharing Center
+1. Control Panel\Network and Internet\Network and Sharing Center\Change adapter settings
 2. Right click on Ethernet, select properties
 3. Select IPv4 in the list, change its properties
 4. Set “use the following IP address”
