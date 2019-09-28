@@ -167,7 +167,7 @@ The following variables are available:
 To create our new bag file we want to filter on the basis of topic name - we can see from the usage instructions that the variable "topic" can be used in the filtered expression. We want to filter the messages which have a topic name of /turtle1/command_velocity. Execute the following command:
 
 ```
-rosbag filter <your bagfile> turtlecom.bag 'topic == "/turtle1/command_velocity"
+rosbag filter <your bagfile> turtlecom.bag "topic == '/turtle1/cmd_vel'"
 ```
 If you run  rosbag info on turtlecom.bag. You should see a single topic for command_velocity.
 
