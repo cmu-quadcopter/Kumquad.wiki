@@ -17,7 +17,9 @@ Also, make sure that all of the quad's terminals are connected to your computer 
 
 ## Roscore
 
-Once you've sourced our workspace, run roscore. This will occupy the terminal while it is running, forcing you to open other terminals to run other commands. To avoid this, you can make it a background program. Even as a background program, it will output text to the terminal whenever it wants. To avoid this, pipe its output to dev/null. See the linux guide for how to do these things (editors note: we haven't written this part of the guide yet. It would be great if someone would write it)
+Once you've sourced our workspace, run roscore. This will occupy the terminal while it is running, forcing you to open other terminals to run other commands. Fortunately, there are programs like Terminator that allow us to run multiple  Consult the [installation guide](https://github.com/cmu-quadcopter/Kumquad/wiki/Installing-Terminator) to run terminator 
+
+Alternatively, you can make roscore run as a background program. Even as a background program, it will output text to the terminal whenever it wants. To avoid this, pipe its output to dev/null. See the linux guide for how to do these things (editors note: we haven't written this part of the guide yet. It would be great if someone would write it)
 
 ### If running on the quad
 ```
