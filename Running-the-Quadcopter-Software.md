@@ -19,3 +19,5 @@ This page lists the steps needed to run our quadcopter software. Follow the link
 </p></details>
 
 # Running the Software
+
+[How to Run Our Code](https://github.com/cmu-quadcopter/Kumquad/wiki/How-to-Launch-our-Code)
