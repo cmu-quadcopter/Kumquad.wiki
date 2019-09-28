@@ -9,6 +9,7 @@
 2. Configure: IPv4 Manually
 3. Fill in as below, but get a different IP Address from others 10.0.0.X(check [this spreadsheet](https://docs.google.com/spreadsheets/d/1L6ZIkSBuG2rrW2nFRWOxJlAvK0LL87SY-ZD3bQavE3M/edit#gid=0) for your X)  
 ![](https://github.com/cmu-quadcopter/wiki-photos/blob/master/StartQuad5.png)
+4. Then go to your linux terminal and follow the linux instructions below
 ### Windows:
 1. Control Panel\Network and Internet\Network and Sharing Center\Change adapter settings
 2. Right click on Ethernet, select properties
@@ -17,6 +18,7 @@
 5. Set IP address: get a different IP Address from others 10.0.0.X(check [this spreadsheet](https://docs.google.com/spreadsheets/d/1L6ZIkSBuG2rrW2nFRWOxJlAvK0LL87SY-ZD3bQavE3M/edit#gid=0) for your X)
 6. Set subnet mask 255.255.255.0
 7. Close all networking windows, clicking “ok” or “accept” whenever possible
+8. Then go to your linux terminal and follow the linux instructions below
 ## Connect to Quad:
 1. In Linux: 
 ```
