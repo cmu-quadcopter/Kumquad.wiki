@@ -49,3 +49,4 @@ The Kumquad repository stores a (as of January 2019) current version of the soft
 **Misc**
 
 * [How to Add to this Wiki](https://github.com/cmu-quadcopter/Kumquad/wiki/How-to-Add-to-This-Wiki)
+* [Life Hack: Running multiple terminal windows at once](https://github.com/cmu-quadcopter/Kumquad/wiki/Installing-Terminator)
