@@ -1,0 +1,57 @@
+# Disclaimer
+
+"How to launch the code" is a concept that might change frequently. Check when this page was last updated, and if its been a while, be warned that this might be out of date.
+
+# How to Launch What
+
+## Sourcing
+
+For every new terminal you open, remember to source the workspace. You might be able to skip this step if the terminal is only for visualization, like rviz. On the quad, source the workspace by going to the following directory and doing the following command:
+
+```
+$quad>>cd sandbox/quadcopter
+$quad>>source devel/setup.bash
+```
+
+Also, make sure that all of the quad's terminals are connected to your computer and yours are connected to the quad (if you're running the code on the quad). [Guide](https://github.com/cmu-quadcopter/Kumquad/wiki/Connecting-Quad-and-Local-ROS)
+
+## Roscore
+
+Once you've sourced our workspace, run roscore. This will occupy the terminal while it is running, forcing you to open other terminals to run other commands. To avoid this, you can make it a background program. Even as a background program, it will output text to the terminal whenever it wants. To avoid this, pipe its output to dev/null. See the linux guide for how to do these things (editors note: we haven't written this part of the guide yet. It would be great if someone would write it)
+
+### If running on the quad
+```
+$quad >> roscore
+```
+
+### If running locally
+```
+$local >> roscore
+```
+
+## Our Code
+
+Now launch our code via the following command. Again, this will occupy the terminal while it is running, forcing you to open other terminals to run other commands. To avoid this, you can make it a background program. Even as a background program, it will output text to the terminal whenever it wants. To avoid this, pipe its output to dev/null. See the linux guide for how to do these things (editors note: we haven't written this part of the guide yet. It would be great if someone would write it)
+
+### If running on the quad
+```
+$quad >> roslaunch kumquad iris_bluefox_fisheye.launch
+```
+
+### If running locally
+```
+$local >> roslaunch kumquad iris_bluefox_fisheye.launch live:=false
+```
+
+If you're running locally, now would probably be a good time to launch the [rosbag](https://github.com/cmu-quadcopter/Kumquad/wiki/Using-rosbags) with the recorded data.
+
+## A Visualization of the Output
+
+There are multiple ways to visualize the output. At the lowest level, you can use rostopic echo to see the data raw. Slightly higher up, you can use image_view to see images. And at the highest level, rviz can show images and transforms and lots more in beautiful visualizations. (editors note: it would be great if we had tutorials for all of these things and links to them here)
+
+In specific, there are two topics that we will be most likely interested in:
+
+```
+/mv_25000820/image_raw - these are the pictures from the fisheye camera
+/[some tf-type data showing transform between apriltag and quad; find name with rviz] - the 3D displacement between the apriltag and the quad
+```
