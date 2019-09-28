@@ -12,6 +12,6 @@ _**(WIP)**_
 
 The quad has the following packages, but I don't think we need _all_ of them:
 ```
-apriltags      bluefox2     catkin_simple    kumquad  orb_slam_2_catkin  teraranger
-apriltags-cpp  camera_base  image_undistort  nlopt    pangolin_catkin
+apriltags      bluefox2     catkin_simple*    kumquad  orb_slam_2_catkin*  teraranger*
+apriltags-cpp  camera_base  image_undistort  nlopt    pangolin_catkin*
 ```
