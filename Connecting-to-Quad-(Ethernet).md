@@ -23,7 +23,7 @@
 1. In Linux: 
 ```
 >> ssh robot@10.0.0.1
->>Password: >> robot
+>>Password: >> (check "connecting to the quad" google doc, or ask a team member)
 ```
 2. Accept the key, if first time
 ![](https://github.com/cmu-quadcopter/wiki-photos/blob/master/StartQuad06.png)
