@@ -10,8 +10,21 @@ This is the hard part. ROS workspaces are inextricably linked with the computer 
 
 _**(WIP)**_
 
-The quad has the following packages, but I don't think we need _all_ of them:
+The quad has the following packages:
 ```
 apriltags      bluefox2     catkin_simple*    kumquad  orb_slam_2_catkin*  teraranger*
 apriltags-cpp  camera_base  image_undistort  nlopt    pangolin_catkin*
 ```
+But I think we only need the following:
+```
+apriltags      bluefox2     kumquad    
+apriltags-cpp  camera_base  image_undistort  nlopt    
+```
+
+So try creating a catkin workspace (http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
+
+Then add all of the packages we need and compile the workspace (http://wiki.ros.org/catkin/Tutorials/using_a_workspace)
+
+Also, make sure you know [how to use ROSbags](https://github.com/cmu-quadcopter/Kumquad/wiki/Using-rosbags) and have downloaded one of our ROSbags to test with.
+
+Then run the code (master node, our launchfile, rosbag, visualization) as described [here](https://github.com/cmu-quadcopter/Kumquad/wiki/How-to-Launch-our-Code) and hopefully it will work!
