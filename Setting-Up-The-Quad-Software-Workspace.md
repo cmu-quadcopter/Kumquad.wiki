@@ -8,22 +8,69 @@ This page assumes you have a basic understanding of Linux, ROS Nodes, ROS Worksp
 
 This is the hard part. ROS workspaces are inextricably linked with the computer they are created on, so we cannot simply bundle up the workspace and let you download it. You will need to create the workspace and then download all of the required packages into it.
 
-_**(WIP)**_
+## Create a Workspace
 
-The quad has the following packages:
+This is an abreviated version of [this ROS tutorial](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
+
+First choose/create the directory you want your workspace to be in. The workspace will be entirely contained in a folder in this directory called ``catkin_ws``
+
+Navigate to where you want your workspace to go in the terminal, then type the following command:
+
 ```
-apriltags      bluefox2     catkin_simple*    kumquad  orb_slam_2_catkin*  teraranger*
-apriltags-cpp  camera_base  image_undistort  nlopt    pangolin_catkin*
+mkdir -p ./catkin_ws/src
 ```
-But I think we only need the following:
+
+This will create the folder ``catkin_ws`` with the folder ``src`` inside it.
+
+Navigate into the workspace (``cd catkin_ws``) and run the following command:
+
 ```
-apriltags      bluefox2     kumquad    
+catkin_make
+```
+
+This will set up the needed files and directories for this to be a catkin workspace. You should see new folders ``build`` ``devel`` and ``install`` as well as the new file ``CMakeLists.txt`` in the ``src`` folder. You can now source this workspace with the command ``source devel/setup.bash`` and if you run ``echo $ROS_PACKAGE_PATH`` you will see it includes the directory of this workspace.
+
+Normal ROS commands like ``roscore`` will work now, but this directory doesn't include any of our code yet, so they are all equivalent to just running the commands from your base ROS installation. So let's add our code now.
+
+## Install Required Packages
+
+Catkin is advanced enough that we can add our code by just dropping it into the ``src`` folder as packagees and then running ``catkin_make`` again to compile everything.
+
+Specifically, we need to put the following packages into the ``src`` folder 
+
+```
+apriltags      bluefox2     kumquad          mavros 
 apriltags-cpp  camera_base  image_undistort  nlopt    
 ```
 
-So try creating a catkin workspace (http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
+These can be found at the following locations:
 
-Then add all of the packages we need and compile the workspace (http://wiki.ros.org/catkin/Tutorials/using_a_workspace)
+* apriltags: [https://github.com/cmu-quadcopter/apriltags](https://github.com/cmu-quadcopter/apriltags)
+* apriltags-cpp: [https://github.com/cmu-quadcopter/apriltags-cpp](https://github.com/cmu-quadcopter/apriltags-cpp)
+* kumquad: [https://github.com/cmu-quadcopter/Kumquad](https://github.com/cmu-quadcopter/Kumquad)
+* bluefox2: [https://github.com/KumarRobotics/bluefox2](https://github.com/KumarRobotics/bluefox2)
+* camera_base: [https://github.com/KumarRobotics/camera_base](https://github.com/KumarRobotics/camera_base)
+* image_undistort: [https://github.com/ethz-asl/image_undistort](https://github.com/ethz-asl/image_undistort)
+* mavros: [https://github.com/mavlink/mavros/tree/master/mavros](https://github.com/mavlink/mavros/tree/master/mavros)
+* nlopt: [https://github.com/ethz-asl/nlopt](https://github.com/ethz-asl/nlopt)
+
+With everything installed, it's time to compile it all and hope!
+
+## Compile Everything
+
+To compile, just run the following command:
+
+```
+catkin_make
+```
+
+If you don't see any obvious error messages and it looks like the eight packages you just added were found and compiled, then chances are the command worked properly! If you see errors, check the debugging information below:
+
+### Debuging
+
+<details><summary>Could not find a package configuration file provided by "mavros" with any of the following names:</summary><p>
+
+If you get this error:
 
 ```
 -- Could not find the required component 'mavros'. The following CMake error indicates that you either need to install the package with the same name or change your environment so that it can be found.
@@ -42,6 +89,10 @@ Call Stack (most recent call first):
   CMakeLists.txt:11 (find_package)
 ```
 
-Also, make sure you know [how to use ROSbags](https://github.com/cmu-quadcopter/Kumquad/wiki/Using-rosbags) and have downloaded one of our ROSbags to test with.
+Then you forgot to add the mavros package
 
-Then run the code (master node, our launchfile, rosbag, visualization) as described [here](https://github.com/cmu-quadcopter/Kumquad/wiki/How-to-Launch-our-Code) and hopefully it will work!
+</p></details>
+
+# Conclusion
+
+Now you're ready to [run our code](https://github.com/cmu-quadcopter/Kumquad/wiki/How-to-Launch-our-Code)!
