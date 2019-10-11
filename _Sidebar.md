@@ -28,11 +28,14 @@
 
 
 ***
-**[Running our Code](https://github.com/cmu-quadcopter/Kumquad/wiki/Running-the-Quadcopter-Software)**
-* [Starting the Quad](https://github.com/cmu-quadcopter/Kumquad/wiki/Starting-the-Quad)
- * [Connecting to Quad (Ethernet)](https://github.com/cmu-quadcopter/Kumquad/wiki/Connecting-to-Quad-(Ethernet))
- * [Connecting to Quad (Wifi&ssh)](https://github.com/cmu-quadcopter/Kumquad/wiki/Connecting-to-Quad-(Wifi&ssh))
- * [Running the Quad](https://github.com/cmu-quadcopter/Kumquad/wiki/Running-the-Quad)
+**[Overview](https://github.com/cmu-quadcopter/Kumquad/wiki/Running-the-Quadcopter-Software)**
+ * [Setup (local only)](https://github.com/cmu-quadcopter/Kumquad/wiki/Setting-Up-The-Quad-Software-Workspace)
+ * Setup (with quad)
+   * [Starting the Quad](https://github.com/cmu-quadcopter/Kumquad/wiki/Starting-the-Quad)
+   * [Connecting to Quad (Ethernet)](https://github.com/cmu-quadcopter/Kumquad/wiki/Connecting-to-Quad-(Ethernet))
+   * [Connecting to Quad (Wifi&ssh)](https://github.com/cmu-quadcopter/Kumquad/wiki/Connecting-to-Quad-(Wifi&ssh))
+   * [Linking the Quad to Local](https://github.com/cmu-quadcopter/Kumquad/wiki/Connecting-Quad-and-Local-ROS)
+ * [Running our Code](https://github.com/cmu-quadcopter/Kumquad/wiki/How-to-Launch-our-Code)
 ***
 
 **Misc**
