@@ -73,8 +73,10 @@ With everything installed, it's time to compile it all and hope!
 To compile, just run the following command (note, you have to run this in ``catkin_ws``, not ``catkin_ws/src`` or any other subfolder):
 
 ```
-catkin_make
+catkin_make_isolated
 ```
+
+(in theory this should just be ``catkin_make`` but something is wrong with our version of ``apriltags-cpp`` we should look into getting a new version when we get a chance)
 
 If you don't see any obvious error messages and it looks like the eight packages you just added were found and compiled, then chances are the command worked properly! If you see errors, check the debugging information below:
 
