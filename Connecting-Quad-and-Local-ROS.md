@@ -4,6 +4,8 @@ $quad>>cd sandbox/quadcopter
 $quad>>source devel/setup.bash
 ```
 Then give the quad the IP address it should use to talk to your computer
+
+**_NOTE: Repeat this step for every new local terminal_**
 ```
 $quad >> export ROS_IP=10.0.0.1
 ```
