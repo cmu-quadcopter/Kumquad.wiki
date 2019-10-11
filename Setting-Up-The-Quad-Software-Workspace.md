@@ -63,7 +63,7 @@ These can be found at the following locations:
 * bluefox2: [https://github.com/KumarRobotics/bluefox2](https://github.com/KumarRobotics/bluefox2)
 * camera_base: [https://github.com/KumarRobotics/camera_base](https://github.com/KumarRobotics/camera_base)
 * image_undistort: [https://github.com/ethz-asl/image_undistort](https://github.com/ethz-asl/image_undistort)
-* mavros: [https://github.com/mavlink/mavros/tree/master/mavros](https://github.com/mavlink/mavros/tree/master/mavros)
+* mavros: [https://github.com/mavlink/mavros](https://github.com/mavlink/mavros)
 * nlopt: [https://github.com/ethz-asl/nlopt](https://github.com/ethz-asl/nlopt)
 
 With everything installed, it's time to compile it all and hope!
