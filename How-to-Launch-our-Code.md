@@ -2,6 +2,10 @@
 
 "How to launch the code" is a concept that might change frequently. Check when this page was last updated, and if its been a while, be warned that this might be out of date.
 
+# Alternate Version
+
+Mitchel wrote an alternate version of this article which combines the previous step (linking the quad and your local terminal) and this step (actually running the code). This article explains the theory behind why you do the steps, but Mitchel's is more useful for quick reference. Check out his article at [https://github.com/cmu-quadcopter/Kumquad/wiki/Running-the-Quad](https://github.com/cmu-quadcopter/Kumquad/wiki/Running-the-Quad)
+
 # How to Launch What
 
 ## Sourcing
