@@ -70,7 +70,7 @@ With everything installed, it's time to compile it all and hope!
 
 ## Compile Everything
 
-To compile, just run the following command:
+To compile, just run the following command (note, you have to run this in ``catkin_ws``, not ``catkin_ws/src`` or any other subfolder):
 
 ```
 catkin_make
