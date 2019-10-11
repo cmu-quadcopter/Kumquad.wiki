@@ -40,7 +40,7 @@ then try ``catkin_make`` again
 
 </p></details>
 
-This will set up the needed files and directories for this to be a catkin workspace. You should see new folders ``build`` ``devel`` and ``install`` as well as the new file ``CMakeLists.txt`` in the ``src`` folder. You can now source this workspace with the command ``source devel/setup.bash`` and if you run ``echo $ROS_PACKAGE_PATH`` you will see it includes the directory of this workspace.
+This will set up the needed files and directories for this to be a catkin workspace. You should see new folders ``build`` and ``devel`` as well as the new file ``CMakeLists.txt`` in the ``src`` folder. You can now source this workspace with the command ``source devel/setup.bash`` and if you run ``echo $ROS_PACKAGE_PATH`` you will see it includes the directory of this workspace.
 
 Normal ROS commands like ``roscore`` will work now, but this directory doesn't include any of our code yet, so they are all equivalent to just running the commands from your base ROS installation. So let's add our code now.
 
