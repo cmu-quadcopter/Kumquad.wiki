@@ -59,5 +59,5 @@ In specific, there are two topics that we will be most likely interested in:
 
 ```
 /mv_25000820/image_raw - these are the pictures from the fisheye camera
-/[some tf-type data showing transform between apriltag and quad; find name with rviz] - the 3D displacement between the apriltag and the quad
+/tf - the transform (displacement) between the apriltag and the camera+quad
 ```
