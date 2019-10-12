@@ -107,6 +107,41 @@ Then you forgot to add the mavros package
 
 </p></details>
 
+<details><summary>Failed to process package 'image_undistort'</summary><p>
+
+If you get this error:
+
+```
+[ 66%] Building CXX object CMakeFiles/image_undistort_nodelet.dir/src/undistorter.cpp.o
+c++: internal compiler error: Killed (program cc1plus)
+Please submit a full bug report,
+with preprocessed source if appropriate.
+See <file:///usr/share/doc/gcc-5/README.Bugs> for instructions.
+CMakeFiles/image_undistort_nodelet.dir/build.make:254: recipe for target 'CMakeFiles/image_undistort_nodelet.dir/src/image_undistort.cpp.o' failed
+make[2]: *** [CMakeFiles/image_undistort_nodelet.dir/src/image_undistort.cpp.o] Error 4
+make[2]: *** Waiting for unfinished jobs....
+CMakeFiles/Makefile2:794: recipe for target 'CMakeFiles/image_undistort_nodelet.dir/all' failed
+make[1]: *** [CMakeFiles/image_undistort_nodelet.dir/all] Error 2
+Makefile:138: recipe for target 'all' failed
+make: *** [all] Error 2
+<== Failed to process package 'image_undistort': 
+  Command '['/home/(user)/sandbox/quadcopter/catkin_ws/devel_isolated/bluefox2/env.sh', 'make', '-j4', '-l4']' returned non-zero exit status 2
+
+Reproduce this error by running:
+==> cd /home/(user)/sandbox/quadcopter/catkin_ws/build_isolated/image_undistort && /home/(user)/sandbox/quadcopter/catkin_ws/devel_isolated/bluefox2/env.sh make -j4 -l4
+
+Command failed, exiting.
+
+```
+
+Then you need to install opencv for ROS, which image-undistort relies on. You can do so with the following command:
+
+```
+sudo apt-get install libopencv-dev 
+```
+
+</p></details>
+
 # Conclusion
 
 Now you're ready to [run our code](https://github.com/cmu-quadcopter/Kumquad/wiki/How-to-Launch-our-Code)!
