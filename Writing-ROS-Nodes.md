@@ -277,7 +277,7 @@ In ``catkin_ws/src/quad_tutorials/CMakeLists.txt``, scroll all the way to the bo
 Add the following two lines:
 ```
 add_executable(talker src/talker.cpp)
-target_link_libraries(talker ${catkin_LIBRARIES}}
+target_link_libraries(talker ${catkin_LIBRARIES})
 ```
 
 The first line instructs catkin to create an executable called ``talker`` from the publisher node that we wrote whenever we make this package. The second line tells catkin the libraries that are needed when compiling this executable (``${catkin_LIBRARIES}`` is a variable standing in for a longer list of libraries that were set as standard for this package higher up in this same file; you don't need to understand this in-depth until you are making your own packages, we took care of it when we created this file for the github starter workspace you downloaded).
@@ -285,7 +285,7 @@ The first line instructs catkin to create an executable called ``talker`` from t
 These two lines are required for every node that we want to build and run, so do the same thing for the subscriber node and call the executable ``listener``, like so:
 ```
 add_executable(listener src/listener.cpp)
-target_link_libraries(listener ${catkin_LIBRARIES}}
+target_link_libraries(listener ${catkin_LIBRARIES})
 ```
 
 Now go back to ``catkin_ws/`` and run ``catkin_make``, which will build the project. The last two lines of output after it runs should have
