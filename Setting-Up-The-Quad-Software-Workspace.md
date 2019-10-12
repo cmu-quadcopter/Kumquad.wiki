@@ -142,6 +142,18 @@ sudo apt-get install libopencv-dev
 
 </p></details>
 
+<details><summary>cmake the source does not match the source used to generate cache</summary><p>
+
+If you get this error:
+
+```
+CMake Error: The source "/home/(user)/(path)/catkin_ws/src/(package)/CMakeLists.txt" does not match the source "/home/(user)/(path)/catkin_ws/src/(package)/CMakeLists.txt" used to generate cache.  Re-run cmake with a different source directory.
+```
+
+Then you have an outdated ``build/CMakeCache.txt` or ``build_isolated/catkin_make_isolated.cache`` folder. Remove it (or the entire ``build`` folder) and try again; the correct one will automatically generate when you rerun the make command
+
+</p></details>
+
 # Conclusion
 
 Now you're ready to [run our code](https://github.com/cmu-quadcopter/Kumquad/wiki/How-to-Launch-our-Code)!
