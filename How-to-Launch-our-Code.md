@@ -49,7 +49,7 @@ $quad >> roslaunch kumquad iris_bluefox_fisheye.launch
 $local >> roslaunch kumquad iris_bluefox_fisheye.launch live:=false
 ```
 
-If you're running locally, now would probably be a good time to launch the [rosbag](https://github.com/cmu-quadcopter/Kumquad/wiki/Using-rosbags) with the recorded data.
+If you're running locally, now would probably be a good time to launch the [rosbag](https://github.com/cmu-quadcopter/Kumquad/wiki/Using-rosbags) with the recorded data (try [this one from our github](https://drive.google.com/open?id=17OPD3U8_VAkad4Tuwb0aOpisMewRWCKe)).
 
 ## A Visualization of the Output
 
