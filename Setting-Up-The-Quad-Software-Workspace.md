@@ -75,7 +75,7 @@ To compile, just run the following command (note, you have to run this in ``catk
 catkin build
 ```
 
-If you don't see any obvious error messages and it looks like the eight packages you just added were found and compiled, then chances are the command worked properly! If you see errors, check the debugging information below:
+If you don't see any obvious error messages and it looks like the eight packages you just added were found and compiled, then chances are the command worked properly! You may see warnings like 'CGAL not found' or 'nlopt not found', but this should be fine as long as it compiles. If you see errors, check the debugging information below:
 
 ### Debuging
 
