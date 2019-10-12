@@ -166,7 +166,7 @@ with preprocessed source if appropriate.
 See <file:///usr/share/doc/gcc-5/README.Bugs> for instructions.
 ```
 
-Then you probably ran out of memory during compiling. Try allocating your vm more memory or running catkin build -p2 -j8 instead. This limits the number of build processes run in parallel so the VM doesn't run out of RAM during the build command.
+Then you probably ran out of memory during compiling. Try allocating your vm more memory or running ``catkin build -p2 -j8`` instead. This limits the number of build processes run in parallel so the VM doesn't run out of RAM during the build command.
 
 </p></details>
 
