@@ -154,6 +154,21 @@ Then you have an outdated ``build/CMakeCache.txt` or ``build_isolated/catkin_mak
 
 </p></details>
 
+<details><summary>c++: internal compiler error: Killed (program cc1plus)</summary><p>
+
+If you get this error:
+
+```
+c++: internal compiler error: Killed (program cc1plus)
+Please submit a full bug report,
+with preprocessed source if appropriate.
+See <file:///usr/share/doc/gcc-5/README.Bugs> for instructions.
+```
+
+Then you probably ran out of memory during compiling. Try allocating your vm more memory (or looking up how to ask catkin_make to not run so many parallel processes).
+
+</p></details>
+
 # Conclusion
 
 Now you're ready to [run our code](https://github.com/cmu-quadcopter/Kumquad/wiki/How-to-Launch-our-Code)!
