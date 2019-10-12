@@ -41,3 +41,4 @@
 **Misc**
 
 * [How to Add to this Wiki](https://github.com/cmu-quadcopter/Kumquad/wiki/How-to-Add-to-This-Wiki)
+* [How to Change the Camera Exposure](https://github.com/cmu-quadcopter/Kumquad/wiki/How-to-Change-the-Camera-Exposure)
