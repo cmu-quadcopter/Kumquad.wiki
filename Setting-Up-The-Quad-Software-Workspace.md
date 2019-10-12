@@ -51,7 +51,7 @@ Catkin is advanced enough that we can add our code by just dropping it into the 
 Specifically, we need to put the following packages into the ``src`` folder 
 
 ```
-apriltags      bluefox2     kumquad          mavros 
+apriltags      bluefox2     kumquad           
 apriltags-cpp  camera_base  image_undistort  nlopt    
 ```
 
@@ -63,7 +63,6 @@ These can be found at the following locations:
 * bluefox2: [https://github.com/KumarRobotics/bluefox2](https://github.com/KumarRobotics/bluefox2)
 * camera_base: [https://github.com/KumarRobotics/camera_base](https://github.com/KumarRobotics/camera_base)
 * image_undistort: [https://github.com/ethz-asl/image_undistort](https://github.com/ethz-asl/image_undistort)
-* mavros: [https://github.com/mavlink/mavros](https://github.com/mavlink/mavros)
 * nlopt: [https://github.com/ethz-asl/nlopt](https://github.com/ethz-asl/nlopt)
 
 With everything installed, it's time to compile it all and hope!
@@ -101,7 +100,11 @@ Call Stack (most recent call first):
   CMakeLists.txt:11 (find_package)
 ```
 
-Then you forgot to add the mavros package
+Then you need to install the mavros package for ros. Try the following command to do so:
+
+```
+sudo apt-get install ros-kinetic-mavros ros-kinetic-mavros-extras
+```
 
 </p></details>
 
