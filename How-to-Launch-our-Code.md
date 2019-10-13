@@ -10,7 +10,9 @@ Mitchell wrote an alternate version of this article which combines the previous 
 
 ## Sourcing
 
-For every new terminal you open, remember to source the workspace. You might be able to skip this step if the terminal is only for visualization, like rviz. On the quad, source the workspace by going to the following directory and doing the following command:
+For every new terminal you open, remember to source the workspace. Technically, you might be able to skip this step if the terminal is only for visualization, like rviz, but it's best to just always do it.
+
+### If running on the quad
 
 ```
 $quad>>cd sandbox/quadcopter
@@ -18,6 +20,13 @@ $quad>>source devel/setup.bash
 ```
 
 Also, make sure that all of the quad's terminals are connected to your computer and yours are connected to the quad (if you're running the code on the quad). [Guide](https://github.com/cmu-quadcopter/Kumquad/wiki/Connecting-Quad-and-Local-ROS)
+
+### If running locally
+
+```
+$local>>cd <path to workspace>/catkin_ws
+$local>>source devel/setup.bash
+```
 
 ## Roscore
 
