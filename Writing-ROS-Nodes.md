@@ -156,7 +156,7 @@ count++;
 ```
 to increment the variable for the next iteration.
 
-And that’s our subscriber node!
+And that’s our publisher node!
 
 ```
 #include “ros/ros.h”
@@ -192,7 +192,7 @@ Now that we have a node that publishes messages over some topic, the next step i
 
 ## How to do it
 
-It turns out that creating a subscriber node is relatively simple compared to the subscriber. First, we will want to create a new file, called ``listener.cpp``
+It turns out that creating a subscriber node is relatively simple compared to the publisher. First, we will want to create a new file, called ``listener.cpp``
 
 In this file, we want a couple of includes, namely 
 ```
