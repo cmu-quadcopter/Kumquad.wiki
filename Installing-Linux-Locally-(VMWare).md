@@ -2,7 +2,7 @@ This page explains how to use VMWare to create a local version of Linux. Instruc
 
 ## Installing the Ubuntu on a VM
 
-First, head to [Ubuntu 16.04.5 LTS (Xenial Xerus)](http://releases.ubuntu.com/16.04/) page, and download Ubuntu 16.04.2 LTS, or whichever is the most recent LTS release, WITH THE VERSION BEGINNING WITH "16.04". The downloaded file should be an iso. (We need a virtual machine to be able to use this file, don't worry because it doesn't do anything by itself.)
+First, head to [Ubuntu 16.04.5 LTS (Xenial Xerus)](http://releases.ubuntu.com/16.04/) page, and download Ubuntu 16.04.2 LTS Desktop, or whichever is the most recent LTS release, WITH THE VERSION BEGINNING WITH "16.04". The downloaded file should be an iso. (We need a virtual machine to be able to use this file, don't worry because it doesn't do anything by itself.)
 
 Second, go to [CMU Computing Services for VMWare](https://www.cmu.edu/computing/software/all/vmware/index.html). Then click on the quick links on the right to access the VMWare Campus Webstore.
 
