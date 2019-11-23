@@ -47,7 +47,8 @@ Key can be found under the view details after the purchase page.
 ![](https://github.com/cmu-quadcopter/wiki-photos/blob/master/Screen%20Shot%202019-01-26%20at%204.39.48%20PM.png)
 
 ## Extra
-(can copy from orig computer to vmware and vice versa)  
+(can copy from orig computer to vmware and vice versa, if not isolated)
+(if does not work, reboot the vm, like restart the vm not just quit and reopen)
 Ctrl + Shift + v => paste in terminal  
 Ctrl + v => paste not in terminal  
 Ctrl + Shift + c => copy in terminal  
