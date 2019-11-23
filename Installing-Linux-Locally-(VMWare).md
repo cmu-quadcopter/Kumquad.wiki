@@ -48,7 +48,7 @@ Key can be found under the view details after the purchase page.
 
 ## Extra
 (can copy from orig computer to vmware and vice versa, if not isolated)
-(if does not work, reboot the vm, like restart the vm not just quit and reopen)
+(if does not work, reboot the vm, like restart the vm not just quit and reopen)   
 Ctrl + Shift + v => paste in terminal  
 Ctrl + v => paste not in terminal  
 Ctrl + Shift + c => copy in terminal  
