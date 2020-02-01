@@ -28,7 +28,7 @@ The Kumquad repository stores a (as of January 2019) current version of the soft
 
 * [Installing Linux Locally](https://github.com/cmu-quadcopter/Kumquad/wiki/Installing-Linux-Locally)
   * [VMWare](https://github.com/cmu-quadcopter/Kumquad/wiki/Installing-Linux-Locally-(VMWare))
-  * [Windows Store](https://github.com/cmu-quadcopter/Kumquad/wiki/WINDOWS:-A-Simpler-Way-to-Install-Ubuntu-(and-checking-if-it-works))
+  * [Windows Store](https://github.com/cmu-quadcopter/Kumquad/wiki/A-Simpler-Way-to-Install-Ubuntu-for-WINDOWS-(and-checking-if-it-works)))
   * [WSL](https://github.com/cmu-quadcopter/Kumquad/wiki/Installing-Linux-Locally-(WSL))
 * [About Ubuntu and the terminal](https://github.com/cmu-quadcopter/Kumquad/wiki/Useful-Notes-About-Ubuntu-and-Terminal)
 
