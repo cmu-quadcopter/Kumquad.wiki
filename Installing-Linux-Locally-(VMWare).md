@@ -24,7 +24,7 @@ After login, add **VMWare Workstation 15** to cart, and "buy" it. After which yo
 
 ## For Mac
 
-After login, add **VMWare Fusion 8 (for Mac OS X)** to cart, and "buy" it. After which you should be given a download link and a license key. Install the program as normal and enter the license key. If you have trouble, look below for pictures. After installation, follow below steps:
+After login, add **VMWare Fusion 11 (for Mac OS X)** to cart, and "buy" it. After which you should be given a download link and a license key. Install the program as normal and enter the license key. If you have trouble, look below for pictures. After installation, follow below steps:
 
 1. Launch VMWare Fusion
 2. Click on File - New and choose to Install from disc or image.
