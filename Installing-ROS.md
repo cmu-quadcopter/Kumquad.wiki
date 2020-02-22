@@ -129,4 +129,4 @@ sudo apt install ros-kinetic-mavros-extras ros-kinetic-turtlebot ros-kinetic-tur
 
 You may choose to read up on the official tutorial series on the ROS website [here](http://wiki.ros.org/ROS/Tutorials). These tutorials contain everything you could ever need to know about ROS, but are very long. If you want to save time, read our abbreviated versions on this wiki.
 
-The next steps are setting up your ROS workspace and learning how to use ROS.
+The next steps are setting up your ROS workspace and [learning how to use ROS.](https://github.com/cmu-quadcopter/Kumquad/wiki/Our-ROS-Tutorials)
