@@ -33,6 +33,7 @@ NOTE: If you experience issues with the ```sudo apt update``` command, it is pos
 
 
 If you get the error message "E: Unable to locate package ros-kinetic-desktop-full" after running "sudo apt install ros-kinetic-desktop-full", check your Ubuntu version: ROS Kinetic does not have a version for Ubuntu 18.
+Or key is updated. See http://wiki.ros.org/kinetic/Installation/Ubuntu on 1.3 Set up your keys.
 
 ***
 
