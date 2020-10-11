@@ -128,6 +128,14 @@ At the top left corner, the “Topic” entry enables us to add any topic which 
 
 Now, clicking anywhere on the window of the terminal in which we run the turtle_teleop_key command enables us to move our turtle with keyboard presses again. When we move our turtle now, we can see the x and y positions of the turtle now updating with time. If we want to hide any specific topic on the plot, press the minus button on the left which gives you a menu of all the topics now shown on the graph. Pressing on the topic deletes it from the plot. If we press on both “/turtle1/pose/y” and “/turtle1/pose/x”, the plot is now empty and the timeline returns back to its original state.
 
+If you encounter an error with rqt_plot related to something about matplotlib and algebra errors, try entering the following lines, which will update matplotlib, and running it again:
+
+```
+sudo apt install python-pip
+python -m pip install -U pip
+python -m pip install -U matplotlib
+```
+
 ## Conclusion
 
 Now we have learned what ROS nodes are, how to run them, and how they communicate between each other, even going so far as to write and publish our own messages for the ``turtlesim`` node to read. At this point, we are ready to start writing programs with ROS, as we will do in our [next tutorial](https://github.com/cmu-quadcopter/Kumquad/wiki/Writing-ROS-Nodes).
