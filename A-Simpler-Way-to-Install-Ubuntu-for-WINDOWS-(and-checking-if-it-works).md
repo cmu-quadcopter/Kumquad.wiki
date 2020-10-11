@@ -50,5 +50,7 @@ Site: [https://mobaxterm.mobatek.net/download.html](https://mobaxterm.mobatek.ne
 Disclaimer: Please Please Please, for any software you ever download, make an informed decision of what software to download onto your computer and when! Know which version to download, what this may conflict with, and make sure you trust the software provider.
 
 
-## Now, before you run any GUI programs, run the following line in Ubuntu, and you should be solid! 
-export DISPLAY=:0
+## Now, before you run any GUI programs, do the following in Ubuntu, and you should be solid! 
+Look at your Xserver software to see the IP (in MobaXTerm you can hover over the XServer button on the top right or go digging through the XServer files) and enter the following line
+export DISPLAY=<YOUR IP HERE>
+with <YOUR IP HERE> replaced with your IP.
